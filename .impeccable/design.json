@@ -1,0 +1,424 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-30T20:02:11.898Z",
+  "title": "Design System: Rage Typing",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Plum Ink",
+        "canonical": "#2b0616",
+        "tonalRamp": [
+          "oklch(15% 0.022 358)",
+          "oklch(26% 0.038 358)",
+          "oklch(38% 0.055 358)",
+          "oklch(49% 0.064 358)",
+          "oklch(61% 0.064 358)",
+          "oklch(72% 0.051 358)",
+          "oklch(84% 0.032 358)",
+          "oklch(95% 0.013 358)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.000 139)",
+          "oklch(26% 0.000 139)",
+          "oklch(38% 0.000 139)",
+          "oklch(49% 0.000 139)",
+          "oklch(61% 0.000 139)",
+          "oklch(72% 0.000 139)",
+          "oklch(84% 0.000 139)",
+          "oklch(95% 0.000 139)"
+        ]
+      },
+      "ground-calm": {
+        "role": "secondary",
+        "displayName": "Ground Calm",
+        "canonical": "#8fd0ff",
+        "tonalRamp": [
+          "oklch(15% 0.033 241)",
+          "oklch(26% 0.056 241)",
+          "oklch(38% 0.080 241)",
+          "oklch(49% 0.094 241)",
+          "oklch(61% 0.094 241)",
+          "oklch(72% 0.075 241)",
+          "oklch(84% 0.047 241)",
+          "oklch(95% 0.019 241)"
+        ]
+      },
+      "ground-annoyed": {
+        "role": "secondary",
+        "displayName": "Ground Annoyed",
+        "canonical": "#a5e8c4",
+        "tonalRamp": [
+          "oklch(15% 0.029 161)",
+          "oklch(26% 0.050 161)",
+          "oklch(38% 0.071 161)",
+          "oklch(49% 0.084 161)",
+          "oklch(61% 0.084 161)",
+          "oklch(72% 0.067 161)",
+          "oklch(84% 0.042 161)",
+          "oklch(95% 0.017 161)"
+        ]
+      },
+      "ground-heated": {
+        "role": "secondary",
+        "displayName": "Ground Heated",
+        "canonical": "#e4ee6c",
+        "tonalRamp": [
+          "oklch(15% 0.054 113)",
+          "oklch(26% 0.092 113)",
+          "oklch(38% 0.131 113)",
+          "oklch(49% 0.154 113)",
+          "oklch(61% 0.154 113)",
+          "oklch(72% 0.123 113)",
+          "oklch(84% 0.077 113)",
+          "oklch(95% 0.031 113)"
+        ]
+      },
+      "ground-furious": {
+        "role": "secondary",
+        "displayName": "Ground Furious",
+        "canonical": "#ffd84a",
+        "tonalRamp": [
+          "oklch(15% 0.056 93)",
+          "oklch(26% 0.095 93)",
+          "oklch(38% 0.135 93)",
+          "oklch(49% 0.159 93)",
+          "oklch(61% 0.159 93)",
+          "oklch(72% 0.127 93)",
+          "oklch(84% 0.079 93)",
+          "oklch(95% 0.032 93)"
+        ]
+      },
+      "ground-unhinged": {
+        "role": "secondary",
+        "displayName": "Ground Unhinged",
+        "canonical": "#ffb93a",
+        "tonalRamp": [
+          "oklch(15% 0.055 78)",
+          "oklch(26% 0.094 78)",
+          "oklch(38% 0.132 78)",
+          "oklch(49% 0.156 78)",
+          "oklch(61% 0.156 78)",
+          "oklch(72% 0.125 78)",
+          "oklch(84% 0.078 78)",
+          "oklch(95% 0.031 78)"
+        ]
+      },
+      "ground-meltdown": {
+        "role": "secondary",
+        "displayName": "Ground Meltdown",
+        "canonical": "#ff9d2e",
+        "tonalRamp": [
+          "oklch(15% 0.057 63)",
+          "oklch(26% 0.098 63)",
+          "oklch(38% 0.139 63)",
+          "oklch(49% 0.163 63)",
+          "oklch(61% 0.163 63)",
+          "oklch(72% 0.131 63)",
+          "oklch(84% 0.082 63)",
+          "oklch(95% 0.033 63)"
+        ]
+      },
+      "gel-calm": {
+        "role": "primary",
+        "displayName": "Gel Calm",
+        "canonical": "#ff9ccb",
+        "tonalRamp": [
+          "oklch(15% 0.045 350)",
+          "oklch(26% 0.078 350)",
+          "oklch(38% 0.110 350)",
+          "oklch(49% 0.130 350)",
+          "oklch(61% 0.130 350)",
+          "oklch(72% 0.104 350)",
+          "oklch(84% 0.065 350)",
+          "oklch(95% 0.026 350)"
+        ]
+      },
+      "gel-annoyed": {
+        "role": "primary",
+        "displayName": "Gel Annoyed",
+        "canonical": "#ff8bbb",
+        "tonalRamp": [
+          "oklch(15% 0.052 355)",
+          "oklch(26% 0.090 355)",
+          "oklch(38% 0.127 355)",
+          "oklch(49% 0.149 355)",
+          "oklch(61% 0.149 355)",
+          "oklch(72% 0.119 355)",
+          "oklch(84% 0.075 355)",
+          "oklch(95% 0.030 355)"
+        ]
+      },
+      "gel-heated": {
+        "role": "primary",
+        "displayName": "Gel Heated",
+        "canonical": "#ff7aa6",
+        "tonalRamp": [
+          "oklch(15% 0.058 1)",
+          "oklch(26% 0.100 1)",
+          "oklch(38% 0.142 1)",
+          "oklch(49% 0.167 1)",
+          "oklch(61% 0.167 1)",
+          "oklch(72% 0.134 1)",
+          "oklch(84% 0.084 1)",
+          "oklch(95% 0.033 1)"
+        ]
+      },
+      "gel-furious": {
+        "role": "primary",
+        "displayName": "Gel Furious",
+        "canonical": "#ff6a80",
+        "tonalRamp": [
+          "oklch(15% 0.064 14)",
+          "oklch(26% 0.109 14)",
+          "oklch(38% 0.154 14)",
+          "oklch(49% 0.182 14)",
+          "oklch(61% 0.182 14)",
+          "oklch(72% 0.145 14)",
+          "oklch(84% 0.091 14)",
+          "oklch(95% 0.036 14)"
+        ]
+      },
+      "gel-unhinged": {
+        "role": "primary",
+        "displayName": "Gel Unhinged",
+        "canonical": "#ff5262",
+        "tonalRamp": [
+          "oklch(15% 0.073 20)",
+          "oklch(26% 0.125 20)",
+          "oklch(38% 0.177 20)",
+          "oklch(49% 0.208 20)",
+          "oklch(61% 0.208 20)",
+          "oklch(72% 0.167 20)",
+          "oklch(84% 0.104 20)",
+          "oklch(95% 0.042 20)"
+        ]
+      },
+      "gel-meltdown": {
+        "role": "primary",
+        "displayName": "Gel Meltdown",
+        "canonical": "#ff3650",
+        "tonalRamp": [
+          "oklch(15% 0.081 20)",
+          "oklch(26% 0.140 20)",
+          "oklch(38% 0.198 20)",
+          "oklch(49% 0.233 20)",
+          "oklch(61% 0.233 20)",
+          "oklch(72% 0.186 20)",
+          "oklch(84% 0.116 20)",
+          "oklch(95% 0.047 20)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Stacked lowercase logo."
+      },
+      "mood": {
+        "displayName": "Mood",
+        "purpose": "Current rage word."
+      },
+      "rant": {
+        "displayName": "Rant",
+        "purpose": "Text typed on the belly."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Pop it button."
+      },
+      "tag-line": {
+        "displayName": "Tag line",
+        "purpose": "The surviving sentence."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Instructions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Pills, buttons and bold facts."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Stats, fuse and footer."
+      }
+    },
+    "shadows": [
+      {
+        "name": "tag-lift",
+        "value": "0 22px 44px -14px color-mix(in srgb, var(--ink) 45%, transparent)",
+        "purpose": "The hanging tag."
+      },
+      {
+        "name": "punched-hole",
+        "value": "inset 0 3px 4px color-mix(in srgb, var(--ink) 40%, transparent)",
+        "purpose": "Hole in the tag."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Presses, flings and swings."
+      },
+      {
+        "name": "colour-shift",
+        "value": "600ms ease-out",
+        "purpose": "Ground and gel change level."
+      },
+      {
+        "name": "hover",
+        "value": "160ms ease-out",
+        "purpose": "Pill and button fills."
+      },
+      {
+        "name": "press",
+        "value": "180ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Button squash."
+      },
+      {
+        "name": "armed",
+        "value": "1700ms cubic-bezier(0.5, 0, 0.9, 0.6)",
+        "purpose": "Toy holds its breath."
+      },
+      {
+        "name": "pop",
+        "value": "90ms ease-out",
+        "purpose": "Toy bursts."
+      },
+      {
+        "name": "fling",
+        "value": "620ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Droplets fly out."
+      },
+      {
+        "name": "swing",
+        "value": "1100ms cubic-bezier(0.16, 1, 0.3, 1) 120ms",
+        "purpose": "Tag arrives."
+      },
+      {
+        "name": "fuse",
+        "value": "9s linear",
+        "purpose": "Tag lifetime."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "narrow",
+        "value": "900px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Pop it Button",
+      "kind": "button",
+      "refersTo": "button-pop",
+      "description": "The one action on the toy.",
+      "html": "<button class=\"ds-pop\">Pop it</button>",
+      "css": ".ds-pop{min-height:72px;padding:0 46px 4px;border:0;border-radius:36px;background:var(--ink);color:var(--ground);font:400 34px/1 var(--fat);white-space:nowrap;cursor:pointer;transition:scale 180ms var(--out)}.ds-pop:hover{scale:1.05}.ds-pop:active{scale:1.04 .92}.ds-pop:disabled{opacity:0;pointer-events:none}.ds-pop:focus-visible{outline:3px solid var(--ink);outline-offset:3px}"
+    },
+    {
+      "name": "Main Button",
+      "kind": "button",
+      "refersTo": "button-main",
+      "description": "Leading action on a tag.",
+      "html": "<button class=\"ds-main\">Send it</button>",
+      "css": ".ds-main{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:2px solid var(--ink);border-radius:24px;background:transparent;color:var(--ink);font:700 17px/1.4 var(--text),system-ui,sans-serif;cursor:pointer;transition:background 160ms ease-out,scale 180ms var(--out)}.ds-main:active{scale:1.02 .94}.ds-main:disabled{opacity:.6;cursor:default}.ds-main:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.ds-main{background:var(--ink);color:#fff}"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Other tag actions.",
+      "html": "<button class=\"ds-outline\">Copy link</button>",
+      "css": ".ds-outline{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border:2px solid var(--ink);border-radius:24px;background:transparent;color:var(--ink);font:700 17px/1.4 var(--text),system-ui,sans-serif;cursor:pointer;transition:background 160ms ease-out,scale 180ms var(--out)}.ds-outline:active{scale:1.02 .94}.ds-outline:disabled{opacity:.6;cursor:default}.ds-outline:focus-visible{outline:3px solid var(--ink);outline-offset:3px}.ds-outline:hover{background:color-mix(in srgb,var(--ink) 10%,transparent)}"
+    },
+    {
+      "name": "Persona Pills",
+      "kind": "chip",
+      "refersTo": "pill",
+      "description": "Choose who answers. The filled pill is active.",
+      "html": "<div class=\"ds-pills\"><button class=\"ds-pill ds-active\" aria-pressed=\"true\">Sarcastic mirror</button><button class=\"ds-pill\" aria-pressed=\"false\">Corporate HR</button></div>",
+      "css": ".ds-pills{display:grid;justify-items:end;gap:2px;padding:12px;background:var(--ground)}.ds-pill{min-height:44px;padding:0 16px;border:0;border-radius:22px;background:transparent;color:var(--ink);font:700 17px/1.4 var(--text),system-ui,sans-serif;cursor:pointer;transition:background 160ms ease-out,color 160ms ease-out}.ds-pill:hover{background:color-mix(in srgb,var(--ink) 12%,transparent)}.ds-pill.ds-active{background:var(--ink);color:var(--ground)}.ds-pill:focus-visible{outline:3px solid var(--ink);outline-offset:3px}"
+    },
+    {
+      "name": "Toy With Rant Field",
+      "kind": "input",
+      "description": "Signature toy at calm, with the field on its belly.",
+      "html": "<label class=\"ds-toy\"><svg class=\"ds-body\" viewBox=\"0 0 1000 720\" aria-hidden=\"true\"><defs><radialGradient id=\"ds-gel\" cx=\".36\" cy=\".2\" r=\".95\"><stop offset=\"0\" class=\"ds-hi\"/><stop offset=\".5\" class=\"ds-mid\"/><stop offset=\"1\" class=\"ds-lo\"/></radialGradient></defs><path class=\"ds-shape\" d=\"M500 8C742 8 962 104 987 334C1012 582 815 706 500 706C185 706 -12 582 13 334C38 104 258 8 500 8Z\" fill=\"url(#ds-gel)\"/><path d=\"M92 262C116 186 162 134 226 106M78 338L80 322\" fill=\"none\" stroke=\"#fff\" stroke-width=\"26\" stroke-linecap=\"round\" opacity=\".8\"/><svg x=\"240\" y=\"65\" width=\"520\" height=\"280\" viewBox=\"0 0 520 280\"><ellipse cx=\"124\" cy=\"112\" rx=\"50\" ry=\"60\" fill=\"#fff\"/><ellipse cx=\"396\" cy=\"112\" rx=\"50\" ry=\"60\" fill=\"#fff\"/><circle cx=\"136\" cy=\"126\" r=\"27\" fill=\"#2b0616\"/><circle cx=\"384\" cy=\"126\" r=\"27\" fill=\"#2b0616\"/><circle cx=\"126.6\" cy=\"115.2\" r=\"7.6\" fill=\"#fff\"/><circle cx=\"374.6\" cy=\"115.2\" r=\"7.6\" fill=\"#fff\"/><path d=\"M62 58H186M334 58H458\" stroke=\"#2b0616\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M222 206H298\" stroke=\"#2b0616\" stroke-width=\"15\" stroke-linecap=\"round\" fill=\"none\"/></svg></svg><textarea class=\"ds-rant\" rows=\"1\" placeholder=\"Go off.\" aria-label=\"Your rant\"></textarea></label>",
+      "css": ".ds-toy{position:relative;display:block;width:420px;max-width:100%;aspect-ratio:1000/720}.ds-body{width:100%;height:100%;overflow:visible}.ds-hi{stop-color:color-mix(in srgb,var(--gel) 68%,#fff)}.ds-mid{stop-color:var(--gel)}.ds-lo{stop-color:color-mix(in srgb,var(--gel) 86%,#c4003c)}.ds-rant{position:absolute;left:12%;top:58%;width:76%;border:0;outline:0;resize:none;background:transparent;color:var(--ink);text-align:center;font:400 30px/1.08 var(--fat)}.ds-rant::placeholder{color:color-mix(in srgb,var(--ink) 82%,var(--gel));opacity:1}.ds-toy:has(.ds-rant:focus-visible) .ds-shape{stroke:var(--ink);stroke-width:5;vector-effect:non-scaling-stroke}"
+    },
+    {
+      "name": "Swing Tag",
+      "kind": "card",
+      "refersTo": "tag",
+      "description": "The shareable result.",
+      "html": "<article class=\"ds-tag\"><svg class=\"ds-cord\" viewBox=\"0 0 44 104\" aria-hidden=\"true\"><path d=\"M22 96C12 74 20 62 22 56C2 40 4 6 22 6C40 6 42 40 22 56\"/><circle cx=\"22\" cy=\"57\" r=\"6\"/></svg><div class=\"ds-band\"><svg width=\"124\" viewBox=\"0 0 520 280\" aria-hidden=\"true\"><ellipse cx=\"124\" cy=\"112\" rx=\"50\" ry=\"60\" fill=\"#fff\"/><ellipse cx=\"396\" cy=\"112\" rx=\"50\" ry=\"60\" fill=\"#fff\"/><circle cx=\"136\" cy=\"126\" r=\"27\" fill=\"#2b0616\"/><circle cx=\"384\" cy=\"126\" r=\"27\" fill=\"#2b0616\"/><circle cx=\"126.6\" cy=\"115.2\" r=\"7.6\" fill=\"#fff\"/><circle cx=\"374.6\" cy=\"115.2\" r=\"7.6\" fill=\"#fff\"/><path d=\"M62 58H186M334 58H458\" stroke=\"#2b0616\" stroke-width=\"20\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M222 206H298\" stroke=\"#2b0616\" stroke-width=\"15\" stroke-linecap=\"round\" fill=\"none\"/></svg><strong>calm</strong></div><p class=\"ds-line\">This one already popped.</p><p class=\"ds-from\">Sarcastic mirror</p></article>",
+      "css": ".ds-tag{position:relative;width:min(460px,100%);box-sizing:border-box;margin-top:66px;padding:64px 28px 26px;border-radius:64px 64px 26px 26px;background:#fff;color:var(--ink);box-shadow:0 22px 44px -14px color-mix(in srgb,var(--ink) 45%,transparent);rotate:-2deg}.ds-tag::before{content:\"\";position:absolute;top:20px;left:50%;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:var(--ground);box-shadow:inset 0 3px 4px color-mix(in srgb,var(--ink) 40%,transparent)}.ds-cord{position:absolute;z-index:1;bottom:calc(100% - 38px);left:50%;width:44px;margin-left:-22px;fill:var(--ink)}.ds-cord path{fill:none;stroke:var(--ink);stroke-width:4;stroke-linecap:round}.ds-band{display:flex;align-items:center;gap:16px;padding:14px 20px;border-radius:34px;background:var(--gel)}.ds-band strong{font:400 30px/1 var(--fat)}.ds-line{margin:22px 0 0;font:400 32px/1.14 var(--fat);word-spacing:.05em;text-wrap:balance}.ds-from{margin:12px 0 0;font:700 17px/1.4 var(--text),system-ui,sans-serif}"
+    },
+    {
+      "name": "Status Bubble",
+      "kind": "custom",
+      "refersTo": "notice",
+      "description": "Notices and errors.",
+      "html": "<p class=\"ds-notice\" role=\"status\">Rage Pass is on.</p>",
+      "css": ".ds-notice{width:max-content;max-width:100%;box-sizing:border-box;margin:0;padding:12px 20px;border-radius:24px;background:#fff;color:var(--ink);font:700 17px/1.4 var(--text),system-ui,sans-serif;text-align:center}"
+    },
+    {
+      "name": "Droplet",
+      "kind": "custom",
+      "description": "Splat piece left by the pop.",
+      "html": "<i class=\"ds-drop\" aria-hidden=\"true\"></i>",
+      "css": ".ds-drop{display:block;width:100px;height:78px;border-radius:54% 46% 48% 52% / 58% 52% 48% 42%;background:radial-gradient(circle at 34% 28%,#fff 0 9%,transparent 11%),var(--gel)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Squishy That Gets Mad With You",
+    "overview": "One giant glossy gel toy owns the screen. You type on its belly, it squishes on every key, its face hardens, and the whole page heats from sky blue to orange. When you stop it pops into droplets, and only its white swing tag is left.\n\nThe world is molded, wet and loud: drenched flat grounds, gel with real highlights, plum ink, fat rounded lettering. The toy carries all the volume. Everything around it is plain type hugging the edges. It refuses the black page with a neon text box.",
+    "keyCharacteristics": [
+      "One object per screen: the toy, then the tag.",
+      "Page and gel change colour together, one pair per rage level.",
+      "One ink for type, controls and facial features.",
+      "Fat lettering for the toy's voice, Gabarito for everything practical.",
+      "Motion behaves like rubber: squish, hold, pop, swing."
+    ],
+    "rules": [
+      {
+        "name": "The Matched Pair Rule",
+        "body": "Ground and gel always come from the same rage level. Set `data-rage` and let both move; never pick one alone.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Ink Rule",
+        "body": "Plum Ink is the only text colour on ground, gel and paper. Lettering flips to ground or paper only when it sits on ink.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lowercase Until Meltdown Rule",
+        "body": "The logo and rage words are lowercase. MELTDOWN is the only word that shouts.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do import `GROUND`, `GEL`, `INK`, `BODY` and `Face` from `app/toy.tsx` for any new surface, including images.",
+      "Do keep controls at least 44px tall and fully capsule shaped.",
+      "Do use `cubic-bezier(0.16, 1, 0.3, 1)` for presses, flings and swings, and 600ms ease-out for colour shifts.",
+      "Do show the rage level as a word and a face as well as a colour.",
+      "Do drop squish, tremble, fling and swing under reduced motion, while keeping the fuse timer running."
+    ],
+    "donts": [
+      "Don't put the experience on a black page or in a neon text box.",
+      "Don't flash the page at high rage; tremble moves the toy only.",
+      "Don't give controls gloss or shadows; those belong to the toy, droplets and tag.",
+      "Don't set text in gel or ground colours on paper.",
+      "Don't use em dashes in shipped copy."
+    ]
+  }
+}
