@@ -67,6 +67,8 @@ export default function Home() {
   const peak = useRef({ rage: 0, kps: 0, startedAt: 0, peakAt: 0 });
 
   useEffect(() => {
+    // Not autoFocus: React skips it when it hydrates a prerendered page.
+    field.current?.focus({ preventScroll: true });
     setDaily(promptOfTheDay());
     setCanShare(typeof navigator.share === "function");
     touch.current = window.matchMedia("(pointer: coarse)").matches;
@@ -419,7 +421,6 @@ export default function Home() {
             <textarea
               ref={field}
               className="rage"
-              autoFocus
               rows={2}
               placeholder={daily ? `Go off. Today: ${daily}` : "Go off."}
               value={text}
