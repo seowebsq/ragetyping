@@ -419,6 +419,7 @@ export default function Home() {
             <textarea
               ref={field}
               className="rage"
+              autoFocus
               rows={2}
               placeholder={daily ? `Go off. Today: ${daily}` : "Go off."}
               value={text}
