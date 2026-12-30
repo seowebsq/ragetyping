@@ -114,16 +114,17 @@ export async function POST(request: Request) {
     return Response.json(
       {
         error: pass
-          ? "Even the pass has limits. Take a breath and try again in a minute."
-          : "Too many burns. Take a breath, or grab a Rage Pass for a higher limit.",
+          ? "Even the pass has limits. Give it a minute, then go again."
+          : "That is a lot of popping. Give it a minute, then go again.",
       },
       { status: 429 }
     );
   }
 
   if (!serverEnv("ANTHROPIC_API_KEY")) {
+    console.error("ANTHROPIC_API_KEY is not configured.");
     return Response.json(
-      { error: "Server is not configured with ANTHROPIC_API_KEY." },
+      { error: "It would not pop. Try again." },
       { status: 500 }
     );
   }
@@ -172,9 +173,11 @@ export async function POST(request: Request) {
       meltdowns,
       pass,
     });
-  } catch (err: any) {
+  } catch (err) {
+    // Never log the request itself: what people type is not kept anywhere.
+    console.error("Pop failed:", (err as Error)?.name, (err as any)?.status);
     return Response.json(
-      { error: err?.message || "Failed to generate burn response." },
+      { error: "It would not pop. Try again." },
       { status: 502 }
     );
   }

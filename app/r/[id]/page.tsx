@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Splat } from "@/app/toy";
+import { Tag } from "@/app/tag";
 import { b64encode } from "@/lib/codec";
 import { getPersona } from "@/lib/personas";
 import { RAGE_NAMES } from "@/lib/rage";
@@ -13,9 +15,9 @@ export async function generateMetadata({
   params: Promise<{ id: string }>;
 }): Promise<Metadata> {
   const framed = await loadFrame((await params).id);
-  if (!framed) return { title: "Burn Receipt | Rage Typing", robots: { index: false } };
+  if (!framed) return { title: "No tag here", robots: { index: false } };
 
-  const title = `${RAGE_NAMES[framed.rage].toUpperCase()}: a framed burn`;
+  const title = `${RAGE_NAMES[framed.rage].toUpperCase()}: a tag worth keeping`;
   const og = `/api/og?l=${encodeURIComponent(b64encode(framed.line))}&p=${framed.persona}&r=${framed.rage}`;
 
   return {
@@ -36,50 +38,35 @@ export default async function FramedReceipt({
 
   if (!framed) {
     return (
-      <main className="stage">
-        <section className="receipt show">
-          <span className="receipt-tag">not found</span>
-          <p className="receipt-line">There is no burn framed here.</p>
-          <Link className="copy" href="/">
-            Type your own rage
-          </Link>
+      <main className="stage solo" data-rage="0">
+        <Splat />
+        <section className="left">
+          <Tag line="There is no tag here.">
+            <div className="tag-actions">
+              <Link className="btn main" href="/">
+                Pop your own
+              </Link>
+            </div>
+          </Tag>
         </section>
       </main>
     );
   }
 
   return (
-    <main
-      className="stage"
-      data-rage={framed.rage}
-      style={{ "--heat": framed.rage / 5 } as React.CSSProperties}
-    >
-      <div className="embers" aria-hidden="true" />
-      <section className="receipt show framed-receipt">
-        <span className="receipt-tag">
-          {getPersona(framed.persona).tag} &middot; framed
-        </span>
-        <p className="receipt-line">{framed.line}</p>
-        <dl className="stats">
-          <div>
-            <dt>peak</dt>
-            <dd>{RAGE_NAMES[framed.rage]}</dd>
+    <main className="stage solo" data-rage={framed.rage}>
+      <Splat />
+      <section className="left">
+        <Tag line={framed.line} from={getPersona(framed.persona).label} stats={framed}>
+          <div className="tag-actions">
+            <Link className="btn main" href="/">
+              Pop your own
+            </Link>
           </div>
-          <div>
-            <dt>top speed</dt>
-            <dd>{framed.kps} keys/sec</dd>
-          </div>
-          <div>
-            <dt>time to peak</dt>
-            <dd>{framed.seconds.toFixed(1)}s</dd>
-          </div>
-        </dl>
-        <Link className="copy" href="/">
-          Type your own rage
-        </Link>
+        </Tag>
       </section>
       <footer className="foot">
-        <span>Framed on {new Date(framed.at).toISOString().slice(0, 10)}. This one does not burn.</span>
+        Kept on {new Date(framed.at).toISOString().slice(0, 10)}. This one stays.
       </footer>
     </main>
   );

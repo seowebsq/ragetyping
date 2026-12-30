@@ -12,14 +12,14 @@ export const runtime = "nodejs";
 export async function POST(request: Request) {
   if (!(await hasPass(request, serverEnv("RAGE_PASS_SECRET")))) {
     return Response.json(
-      { error: "Framing a burn needs a Rage Pass.", needsPass: true },
+      { error: "Keeping a tag needs a Rage Pass.", needsPass: true },
       { status: 402 }
     );
   }
 
   const store = rageKv();
   if (!store) {
-    return Response.json({ error: "Framing is unavailable right now." }, { status: 503 });
+    return Response.json({ error: "Keeping tags is down right now. Try again later." }, { status: 503 });
   }
 
   let body: any;
@@ -30,12 +30,12 @@ export async function POST(request: Request) {
   }
 
   const line = typeof body?.line === "string" ? body.line.slice(0, 500).trim() : "";
-  if (!line) return Response.json({ error: "Nothing to frame." }, { status: 400 });
+  if (!line) return Response.json({ error: "There is no tag to keep." }, { status: 400 });
 
   const framed: Framed = {
     line,
     persona: getPersona(body?.persona).id,
-    rage: Math.min(5, Math.max(0, Number(body?.rage) || 0)),
+    rage: Math.min(5, Math.max(0, Math.round(Number(body?.rage)) || 0)),
     kps: Math.min(99, Math.max(0, Number(body?.kps) || 0)),
     seconds: Math.min(999, Math.max(0, Number(body?.seconds) || 0)),
     at: new Date().toISOString(),
